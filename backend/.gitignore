@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+zero/
+env/
+ENV/
+
+# Logs
+*.log
+
+# Misc
+zero/
